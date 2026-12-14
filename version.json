@@ -1,6 +1,6 @@
 {
-  "version": "2.0.2",
-  "build": 109,
+  "version": "2.1.0",
+  "build": 111,
   "min_build": 0,
-  "notes": "NextCart now lets you know when a new version is available. Bug fixes and performance improvements."
+  "notes": "A fresh new look across the whole app, from sign-in and the dashboard to POS, orders, products and reports. Pages you have already opened now appear instantly, and the app no longer signs you out when the connection drops. Also fixed: employee working hours show correctly, and renewing a plan brings you back to your Subscription page."
 }
