@@ -1,6 +1,6 @@
 {
-  "version": "2.1.1",
-  "build": 112,
+  "version": "2.1.0",
+  "build": 111,
   "min_build": 0,
-  "notes": "Smoother scrolling and faster page changes across the app. Home shortcuts now open without pressing See More first. Easier to find: customer and vendor overviews, bill payments, shipping by agent, sales person report, finance search and stock thresholds."
+  "notes": "A fresh new look across the whole app, from sign-in and the dashboard to POS, orders, products and reports. Pages you have already opened now appear instantly, and the app no longer signs you out when the connection drops. Also fixed: employee working hours show correctly, and renewing a plan brings you back to your Subscription page."
 }
