@@ -1,6 +1,6 @@
 {
-  "version": "2.1.2",
-  "build": 113,
+  "version": "2.2.0",
+  "build": 114,
   "min_build": 0,
-  "notes": "Fixed: the app could get stuck on the opening screen after reinstalling or moving to a new phone. Also new: smoother scrolling and faster page changes, Home shortcuts that open without pressing See More, and easier access to customer and vendor overviews, bill payments, shipping by agent, finance search and stock thresholds."
+  "notes": "Easier to get started: choose English or বাংলা on the first screen, and pick up an unfinished signup where you left off. Home now shows what is left to set up your shop. Add the stock you already have while adding a product. Fixed: lists that stayed empty after a bad connection now offer a retry, the keyboard no longer pops back up in forms, and text on the login and signup screens stays readable while you type."
 }
